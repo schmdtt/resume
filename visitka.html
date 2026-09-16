@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Визитка — Свешников Матвей</title>
+<style>
+  :root{
+    --bg:#0f172a; --accent:#22d3ee; --accent2:#3b82f6;
+    --text:#e6edf6; --muted:#93a4bd; --border:#22304a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:#0b1120; font-family:'Segoe UI',system-ui,sans-serif;
+    min-height:100vh; display:flex; flex-direction:column;
+    align-items:center; justify-content:center; gap:20px; padding:24px;
+  }
+  .hint{color:#93a4bd;font-size:14px}
+  /* Карта 90x50 мм */
+  .card{
+    width:90mm; height:50mm; background:var(--bg); color:var(--text);
+    border-radius:5mm; overflow:hidden; position:relative; display:flex;
+    box-shadow:0 20px 50px -20px rgba(0,0,0,.7);
+  }
+  .card::before{
+    content:""; position:absolute; left:0; top:0; bottom:0; width:4mm;
+    background:linear-gradient(180deg,var(--accent),var(--accent2));
+  }
+  .card__left{flex:1; padding:6mm 5mm 5mm 8mm; display:flex; flex-direction:column;}
+  .card__name{font-size:6mm; font-weight:800; line-height:1.1}
+  .card__role{font-size:3.2mm; color:var(--accent); margin-top:2mm; font-weight:600}
+  .card__role span{color:var(--muted)}
+  .card__divider{height:1px;background:var(--border);margin:3.5mm 0}
+  .row{margin-bottom:2.4mm}
+  .row__k{font-size:2.4mm;color:var(--muted)}
+  .row__v{font-size:3mm;font-weight:700}
+  .card__right{
+    width:38mm; display:flex; flex-direction:column; align-items:center;
+    justify-content:center; gap:2mm; padding:4mm;
+  }
+  .qr{background:#fff; padding:2.5mm; border-radius:3mm; width:28mm; height:28mm;}
+  .qr img{width:100%;height:100%;display:block}
+  .card__cap{font-size:2.5mm; text-align:center; line-height:1.3}
+  .card__cap b{color:var(--accent)}
+  @media print{
+    body{background:#fff;gap:0}
+    .hint{display:none}
+    .card{box-shadow:none}
+    @page{size:90mm 50mm;margin:0}
+  }
+</style>
+</head>
+<body>
+  <p class="hint">Визитная карточка 90×50 мм. Печать: Ctrl+P → размер страницы 90×50 мм, без полей.</p>
+  <div class="card">
+    <div class="card__left">
+      <div class="card__name">Свешников<br>Матвей Львович</div>
+      <div class="card__role">Python-разработчик <span>· OSINT / кибербезопасность</span></div>
+      <div class="card__divider"></div>
+      <div class="row"><div class="row__k">Телефон</div><div class="row__v">+7 977 500-00-98</div></div>
+      <div class="row"><div class="row__k">E-mail</div><div class="row__v">flx566@yandex.ru</div></div>
+      <div class="row"><div class="row__k">GitHub</div><div class="row__v">github.com/schmdtt</div></div>
+    </div>
+    <div class="card__right">
+      <div class="qr"><img src="assets/qr.svg" alt="QR-код на резюме" /></div>
+      <div class="card__cap">Сканируйте, чтобы<br><b>открыть резюме</b></div>
+    </div>
+  </div>
+</body>
+</html>

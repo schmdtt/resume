@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Свешников Матвей — Python-разработчик · OSINT / кибербезопасность</title>
+  <meta name="description" content="Резюме Свешникова Матвея Львовича — разработчик на Python, Golang и Rust. OSINT, кибербезопасность, автоматизация, Telegram-боты." />
+  <meta name="author" content="Свешников Матвей Львович" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Свешников Матвей — Python-разработчик" />
+  <meta property="og:description" content="Резюме: Python, Golang, Rust, OSINT, кибербезопасность, автоматизация." />
+  <meta property="og:url" content="https://schmdtt.github.io/resume/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- Прогресс-бар прокрутки -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Навигация -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__brand">
+        <span class="nav__brand-mark">&lt;/&gt;</span> С.М.Л.
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">О себе</a>
+        <a href="#education">Образование</a>
+        <a href="#skills">Навыки</a>
+        <a href="#experience">Опыт</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts" class="nav__cta">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__photo-wrap">
+          <img src="assets/photo.jpg" alt="Фотография — Свешников Матвей" class="hero__photo"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+          <div class="hero__photo-fallback" style="display:none">СМ</div>
+        </div>
+        <div class="hero__text">
+          <p class="hero__eyebrow">Резюме</p>
+          <h1 class="hero__name">Свешников Матвей<br>Львович</h1>
+          <p class="hero__role">Python-разработчик <span class="dot">·</span> OSINT / кибербезопасность</p>
+          <p class="hero__lead">
+            19 лет. Разработчик на Python, Golang и Rust: пишу скрипты, Telegram-ботов,
+            парсеры и системы автоматизации. Интересуюсь OSINT и кибербезопасностью.
+            Совмещаю обучение с работой системным администратором.
+          </p>
+          <ul class="hero__facts">
+            <li><span>📍</span> Москва</li>
+            <li><span>🎂</span> 19 лет</li>
+            <li><span>💼</span> Открыт к предложениям</li>
+          </ul>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">Смотреть проекты</a>
+            <a href="#contacts" class="btn btn--ghost">Связаться</a>
+          </div>
+          <div class="hero__socials">
+            <a href="https://github.com/schmdtt" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+            <a href="https://t.me/schmdtt" target="_blank" rel="noopener" aria-label="Telegram">Telegram</a>
+            <a href="mailto:flx566@yandex.ru" aria-label="Email">Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О СЕБЕ -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">01</span> О себе</h2>
+        <div class="about__grid">
+          <p class="about__text">
+            Люблю доводить идеи до рабочего продукта: от небольшого скрипта-автоматизации
+            до Telegram-ботов с базой данных, планировщиком задач и админ-панелью.
+            В работе ценю чистую логику, надёжность и внимание к деталям.
+          </p>
+          <div class="about__highlights">
+            <div class="hl-card">
+              <span class="hl-card__num">3</span>
+              <span class="hl-card__label">языка<br>программирования</span>
+            </div>
+            <div class="hl-card">
+              <span class="hl-card__num">5+</span>
+              <span class="hl-card__label">учебных и личных<br>проектов</span>
+            </div>
+            <div class="hl-card">
+              <span class="hl-card__num">4</span>
+              <span class="hl-card__label">курс<br>колледжа</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОБРАЗОВАНИЕ -->
+    <section class="section section--alt" id="education">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">02</span> Образование</h2>
+        <div class="edu-card">
+          <div class="edu-card__period">2023 — 2027</div>
+          <div class="edu-card__body">
+            <h3>ГБПОУ «Колледж малого бизнеса №4»</h3>
+            <p class="edu-card__city">Москва</p>
+            <p class="edu-card__spec">Специальность: <b>Информационные системы и программирование</b></p>
+            <p class="edu-card__note">Зачисление 29.08.2023 · сейчас 4 курс</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- НАВЫКИ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">03</span> Навыки</h2>
+        <div class="skills__grid">
+          <div class="skill-group">
+            <h3 class="skill-group__title">Языки программирования</h3>
+            <div class="chips">
+              <span class="chip chip--accent">Python</span>
+              <span class="chip chip--accent">Golang</span>
+              <span class="chip chip--accent">Rust</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">Технологии и фреймворки</h3>
+            <div class="chips">
+              <span class="chip">aiogram 3.x</span>
+              <span class="chip">APScheduler</span>
+              <span class="chip">aiohttp</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">Базы данных</h3>
+            <div class="chips">
+              <span class="chip">SQLite</span>
+              <span class="chip">aiosqlite</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">Инструменты и администрирование</h3>
+            <div class="chips">
+              <span class="chip">Git / GitHub</span>
+              <span class="chip">Linux</span>
+              <span class="chip">Windows Server</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОПЫТ -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">04</span> Опыт и практика</h2>
+        <div class="exp-card">
+          <div class="exp-card__side">
+            <span class="exp-card__badge">Работа</span>
+            <span class="exp-card__period">янв. 2026 — н. в.</span>
+          </div>
+          <div class="exp-card__body">
+            <h3>Системный администратор</h3>
+            <p class="exp-card__org">ООО «АВЕРАЖ» · Москва</p>
+            <ul class="exp-card__tasks">
+              <li>Администрирование серверной и сетевой инфраструктуры</li>
+              <li>Настройка и обслуживание рабочих станций и оборудования</li>
+              <li>Техническая поддержка пользователей</li>
+              <li>Обеспечение информационной безопасности инфраструктуры</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРОЕКТЫ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">05</span> Проекты</h2>
+        <div class="projects__grid">
+
+          <article class="project">
+            <div class="project__head">
+              <h3 class="project__name">NotifyEdge</h3>
+              <a class="project__gh" href="https://github.com/schmdtt/NotifyEdge" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+            <p class="project__desc">Telegram-бот-напоминалка с гибкими сценариями расписаний.</p>
+            <ul class="project__features">
+              <li>Напоминания: ежедневные, по дням недели, каждые N дней, разовые</li>
+              <li>Мультипользовательская поддержка</li>
+              <li>Админ-панель: статистика, поиск, рассылка</li>
+              <li>Авто-восстановление заданий планировщика после перезапуска</li>
+            </ul>
+            <div class="project__tech">
+              <span>Python</span><span>aiogram 3.x</span><span>APScheduler</span><span>aiosqlite</span><span>pytz</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__head">
+              <h3 class="project__name">Alice Telegram Bot</h3>
+              <a class="project__gh" href="https://github.com/schmdtt/alice-telegram-bot" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+            <p class="project__desc">Управление колонкой «Яндекс Алиса» по локальной сети без облачного API.</p>
+            <ul class="project__features">
+              <li>Текстовые и голосовые команды</li>
+              <li>Управление громкостью и воспроизведением</li>
+              <li>Избранные команды, история с повтором</li>
+              <li>Авторизация через Glagol API, команды по WebSocket</li>
+            </ul>
+            <div class="project__tech">
+              <span>Python</span><span>aiogram</span><span>aiohttp</span><span>SQLite</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__head">
+              <h3 class="project__name">Учёт на ПВЗ Wildberries</h3>
+              <span class="project__gh project__gh--muted">приватный</span>
+            </div>
+            <p class="project__desc">Сервис автоматизированного расчёта прибыли по каждой выдаче и клиенту на пункте выдачи — без ручного пересчёта бухгалтерии.</p>
+            <ul class="project__features">
+              <li>Автоматический расчёт прибыли по выдачам</li>
+              <li>Учёт по клиентам</li>
+              <li>Исключение ручных ошибок</li>
+            </ul>
+            <div class="project__tech">
+              <span>Python</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__head">
+              <h3 class="project__name">Парсер маркетплейсов</h3>
+              <span class="project__gh project__gh--muted">приватный</span>
+            </div>
+            <p class="project__desc">Сбор и агрегация данных о товарах и ценах с Wildberries и Яндекс Маркета для анализа.</p>
+            <ul class="project__features">
+              <li>Парсинг двух площадок</li>
+              <li>Агрегация товаров и цен</li>
+              <li>Подготовка данных к анализу</li>
+            </ul>
+            <div class="project__tech">
+              <span>Python</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__head">
+              <h3 class="project__name">Ultra Restore — Windows Update Repair</h3>
+              <a class="project__gh" href="https://github.com/schmdtt/Ultra-Restore-WindowsUpdate" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+            <p class="project__desc">Утилита восстановления работы Центра обновления Windows 10/11 после агрессивных системных твиков.</p>
+            <ul class="project__features">
+              <li>Восстановление служб Windows Update</li>
+              <li>Работа с Windows 10 и 11</li>
+            </ul>
+            <div class="project__tech">
+              <span>Batch</span><span>PowerShell</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="section section--alt" id="contacts">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">06</span> Контакты</h2>
+        <p class="contacts__lead">Открыт к предложениям, стажировкам и интересным задачам.</p>
+        <div class="contacts__grid">
+          <a class="contact-card" href="tel:+79775000098">
+            <span class="contact-card__ic">📞</span>
+            <span class="contact-card__k">Телефон</span>
+            <span class="contact-card__v">+7 977 500-00-98</span>
+          </a>
+          <a class="contact-card" href="mailto:flx566@yandex.ru">
+            <span class="contact-card__ic">✉️</span>
+            <span class="contact-card__k">Email</span>
+            <span class="contact-card__v">flx566@yandex.ru</span>
+          </a>
+          <a class="contact-card" href="https://github.com/schmdtt" target="_blank" rel="noopener">
+            <span class="contact-card__ic">💻</span>
+            <span class="contact-card__k">GitHub</span>
+            <span class="contact-card__v">github.com/schmdtt</span>
+          </a>
+          <a class="contact-card" href="https://t.me/schmdtt" target="_blank" rel="noopener">
+            <span class="contact-card__ic">✈️</span>
+            <span class="contact-card__k">Telegram</span>
+            <span class="contact-card__v">@schmdtt</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Свешников Матвей Львович</span>
+      <span class="footer__note">Резюме · Москва</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
